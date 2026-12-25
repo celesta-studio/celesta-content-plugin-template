@@ -10,10 +10,10 @@ importers:
     devDependencies:
       '@celesta.studio/plugin-build':
         specifier: ~0.12.0
-        version: 0.12.0
+        version: 0.12.1
       '@celesta.studio/react':
         specifier: ~0.12.0
-        version: 0.12.0(react@19.3.1)
+        version: 0.12.1(react@19.3.1)
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.12
@@ -32,16 +32,16 @@ importers:
 
 packages:
 
-  '@celesta.studio/math@0.12.0':
-    resolution: {integrity: sha512-TNEmuZRV2GjA2pJPJtD7aI7pcep1jW+0jH4TvwgAOSuQz6XJSWwnOx2I9UL2cIwYu2vAJVZIxfFFpFG3V9la/g==}
+  '@celesta.studio/math@0.12.1':
+    resolution: {integrity: sha512-i/pyx7sr8R6YAqk+acHgzvUsUCWr0iEkgKKV4Di8XPAcy+r3n+QQRraPs+bMcD7Nbh0zh3ccyR4POlUM/znC9A==}
 
-  '@celesta.studio/plugin-build@0.12.0':
-    resolution: {integrity: sha512-NVYskOjhKb9CYpLsLoZekjARue167jb49KLPKIHY6Cbz2XK1ufVWDJ1599UKFHa/h/G1az7AyfjA1sS6Fbt6JA==}
+  '@celesta.studio/plugin-build@0.12.1':
+    resolution: {integrity: sha512-K7GBpNb0UMT/5OhAXCENpFbK3jcD0t8L9EjvClWOYh6A+7fLTHdy4l2s6YL+J3iFNnNwWX6VMlMbUdBrHE4GnQ==}
     engines: {node: '>=22'}
     hasBin: true
 
-  '@celesta.studio/react@0.12.0':
-    resolution: {integrity: sha512-CFa2aiV13RuQcKtXMrHys8LCasuC9+qccJzfjKQK3gLURMYFEW+RBOjPNTWn9gya5Kg/x4wHlk/CpLdjISYpjw==}
+  '@celesta.studio/react@0.12.1':
+    resolution: {integrity: sha512-XOzKPabRuMBNqXCOSEZh3D7UTG0kgVwi7KzlIxOBdmwS6hGilj31NpaX40LR1lA3/wNJh3GIvzpPwsuop9xJxw==}
     engines: {node: '>=18'}
     peerDependencies:
       react: ^19.3.0
@@ -651,9 +651,9 @@ packages:
 
 snapshots:
 
-  '@celesta.studio/math@0.12.0': {}
+  '@celesta.studio/math@0.12.1': {}
 
-  '@celesta.studio/plugin-build@0.12.0':
+  '@celesta.studio/plugin-build@0.12.1':
     dependencies:
       esbuild: 0.28.2
       fflate: 0.8.4
@@ -662,9 +662,9 @@ snapshots:
       typescript: 5.9.3
       zod: 4.6.7
 
-  '@celesta.studio/react@0.12.0(react@19.3.1)':
+  '@celesta.studio/react@0.12.1(react@19.3.1)':
     dependencies:
-      '@celesta.studio/math': 0.12.0
+      '@celesta.studio/math': 0.12.1
       react: 19.3.1
       react-reconciler: 0.34.0(react@19.3.1)
 
